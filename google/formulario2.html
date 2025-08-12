@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+
+        <title>caracteristicas html5 en formularios</title>
+
+    </head>
+    <body>
+        <h1>caracteristicas de html5</h1>
+        <p>este es un ejemplo de las caracteristicas de html 5</p>
+        <form od="form-order"> 
+
+              
+            <!-- autofocus: campoq recibe el foco-->
+            <!--autocomplete: secompleta con palabras o patrones usados con anterioridad en este campo-->
+            <!-- required: campo obligatorio de completa para continuar-->
+            <!--placeholder: texto q aparece en elcampo -->
+            <p>
+                <label for="name"> Nombre(obligaotrio) </label>
+                <input type="text" name="name" id="name"
+                placeholder="Juan Perez"
+                autofocus
+                autocomplete 
+                required>
+            </p>
+            <p>
+                <label for="passwd">contraseña obligatoria</label>
+                <input type="password" name="passwd" id="passwd"
+                placeholder="q31ds"
+                pattern="[a-z]{3}[0-9]{4}"
+                required > la contraseña debe contener 3 letras y 4 numeros <!--la contraseña debe tener 3 letras y 4 numeros-->
+
+            </p>
+            <p>
+                <label for="phone"> numero de telefono </label>
+                <input type="tel" name="phone" id="phone" placeholder="+9844752166">
+            </p>
+            <p>
+                <label for="email"> casilla de correo</label>
+                <input type="email" name="email" id="name" placeholder="patricioeckers@gmail.com">
+            </p>
+            <p>
+                <label for="website"> pagina web</label>
+                <input type="url" name="website" id="website" placeholder="www.abcd.com">
+            </p>
+            <p>
+                <label for="numberexample"> Numero de temas</label>
+                <input type="number" name="numberexample" id="numberexample" min="2" max="14" placeholder="2" step="2"> entre 2 y 14, solo numeros pares 
+            </p>
+            <p>
+                <label for="deliverydate"> fecha de envio</label>
+                <input type="date" name="deliverydate" id="deliverydate" min="2012-07-16"> (minimo 16 de julio del 2012)
+            </p>
+            <p>
+                <label for="coloxample">seleccione un color</label>
+                <input type="color" name="coloxample" id="coloxample" value="#1A33FF">
+            </p>
+            <p>
+            <label for="buscador">buscador </label>
+            <input type="search" name="buscador" id="buscador">
+            </p>
+            <p>
+            <label for="points"> rango de valores</label>
+            <input type="range" name="points" id="points" min="1" max="10"> (entre 1 y 10)
+            </p>
+
+            <p>
+                <fieldset>
+                    <legend>selecciona una prioridad</legend>
+                    <p><label><input type="radio" name="priority" id="priority" value="baja" checked> BAJA</label> </p>
+                    <p><label><input type="radio" name="priority" id="priority" value="media" > MEDIA</label> </p>
+                    <p><label><input type="radio" name="priority" id="priority" value="alta" > ALTA</label> </p>
+                </fieldset>
+            </p>
+            <p>
+                <fieldset>
+                    <legend>selecciona EL TIPO DE ENVIO</legend>
+                    <p><label><input type="checkbox" name="priority" id="priority" value="urgente" checked> URGENTE</label> </p>
+                    <p><label><input type="checkbox" name="priority" id="priority" value="acuse" > con acuse de recibo</label> </p>
+                    <p><label><input type="checkbox" name="priority" id="priority" value="reembolso" > contra reembolso</label> </p>
+                </fieldset>
+            </p>
+            <input type="submit" value="enviar"/>
+            
+    
+
+        </form>
+
+    </body>
+</html>

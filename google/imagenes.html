@@ -1,0 +1,34 @@
+<!DOCTYPE html> 
+<html>
+
+<img src="thalassa.jpg" width="700" heigt="750" alt="mi libro">
+
+
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa de Imágenes en HTML</title>
+</head>
+<body>
+
+    <h2>Mapa de Imagen de Ejemplo</h2>
+    
+    <!-- Imagen con un mapa -->
+    <img src="thalassa.jpg" alt="Ejemplo de mapa de imagen" usemap="#mapa-ejemplo" width="600" height="400">
+
+    <!-- Definición del mapa de imagen -->
+    <map name="mapa-ejemplo">
+        <!-- Área rectangular -->
+        <area shape="rect" coords="50,50,200,200" href="https://www.ejemplo1.com" alt="Zona 1">
+        
+        <!-- Área circular -->
+        <area shape="circle" coords="400,150,75" href="https://www.ejemplo2.com" alt="Zona 2">
+        
+        <!-- Área poligonal -->
+        <area shape="poly" coords="300,250,350,300,400,250,350,200" href="https://www.ejemplo3.com" alt="Zona 3">
+    </map>
+
+</body>
+</html>
